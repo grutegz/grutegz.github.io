@@ -326,3 +326,38 @@ a:hover {
     padding: 1.5rem 1rem;
   }
 }
+
+/* funny things */
+
+/* window-style panel */
+.panel {
+  float: left;
+  margin-right: 20px;
+
+  border-image-source: url('/assets/icons/frame.png');
+  border-style: solid;
+  border-width: 46px 26px 18px 30px;
+  border-image-width: 46px 94px 14px 30px;
+
+  border-image-slice: 46 94 14 30;
+
+  border-color: transparent;
+  image-rendering: pixelated;
+
+  box-sizing: border-box;
+
+  padding: 8px;
+}
+
+.panel img {
+  margin: 32px auto;
+}
+
+.content {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+  margin: 1.25rem 0;
+}
