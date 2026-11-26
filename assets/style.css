@@ -350,7 +350,7 @@ a:hover {
 }
 
 .panel img {
-  margin: 32px auto;
+  margin: 24px auto;
 }
 
 .content {
@@ -360,4 +360,7 @@ a:hover {
   border-radius: var(--radius-lg);
   overflow-x: auto;
   margin: 1.25rem 0;
+
+  flex: 1 1 320px;
+  min-width: 320px;
 }
